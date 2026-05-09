@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>FinLedger</title>
+
+<style>
+
+/* ================= BODY ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F6F1E9;   /* light cream */
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    height: 90px;
+    background-color: #2B2D5A;   /* dark navy */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.left {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.right {
+    display: flex;
+    gap: 15px;
+}
+
+.right button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #D88CB2;   /* pink lavender */
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.right button:hover {
+    background-color: #D56C86;   /* darker pink */
+    transform: scale(1.05);
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+    font-size: 48px;
+    text-align: center;
+    margin-top: 90px;
+    color: #2B2D5A;
+    font-weight: bold;
+}
+
+.caption {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 18px;
+    color: #5A5A5A;
+    line-height: 1.7;
+}
+
+/* ================= START BUTTON ================= */
+.start {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.start button {
+    height: 48px;
+    width: 210px;
+    background-color: #2B2D5A;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start button:hover {
+    background-color: #D56C86;
+    transform: translateY(-3px);
+}
+
+/* ================= FEATURE BOXES ================= */
+.boxes {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 80px;
+    flex-wrap: wrap;
+    padding-bottom: 60px;
+}
+
+.box1 {
+    height: 270px;
+    width: 280px;
+    background-color: white;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.4s;
+    border-top: 6px solid #D88CB2;
+}
+
+.box1:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2B2D5A;
+    margin-bottom: 18px;
+}
+
+.para {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    .hero {
+        font-size: 36px;
+        padding: 0 15px;
+    }
+
+    .caption {
+        padding: 0 20px;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="left">FinLedger</div>
+
+    <div class="right">
+        <a href="registration.jsp">
+            <button>Registration</button>
+        </a>
+
+        <a href="login.jsp">
+            <button>Login</button>
+        </a>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<div class="hero">
+    Smart Tracking. Better Living.
+</div>
+
+<div class="caption">
+    💼 FinLedger helps you record, manage, and analyze your expenses efficiently.
+</div>
+
+<!-- START BUTTON -->
+<div class="start">
+    <button>Get Started</button>
+</div>
+
+<!-- FEATURE BOXES -->
+<div class="boxes">
+
+    <div class="box1">
+        <div class="title">📊 Track Expenses</div>
+
+        <div class="para">
+            Easily record and monitor your daily income and expenses with a structured system designed to provide accurate and real-time financial tracking.
+        </div>
+    </div>
+
+    <div class="box1">
+        <div class="title">📁 Categorize Spending</div>
+
+        <div class="para">
+            Organize your expenses into meaningful categories such as Food, Travel, Bills, and Shopping to gain better clarity and control over your spending habits.
+        </div>
+    </div>
+
+    <div class="box1">
+        <div class="title">📈 View Reports</div>
+
+        <div class="para">
+            Generate detailed monthly and yearly financial reports that help you analyze spending patterns and make smarter, data-driven budgeting decisions.
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
